@@ -7,6 +7,8 @@ It has a scroll-driven hero, a catalogue preview and mobile navigation, and is d
 - Live website: https://rango-rose-3zz3.vercel.app/
 - Repository: https://github.com/Fahad13-jpg/rango-rose
 
+![Rango Rose home page](screenshots/home.png)
+
 ## Project layout
 
 - app/, components/, and public/ contain the Next.js storefront.
